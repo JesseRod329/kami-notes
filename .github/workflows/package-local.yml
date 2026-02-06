@@ -1,0 +1,23 @@
+name: Package Local Artifact
+
+on:
+  workflow_dispatch:
+
+jobs:
+  package:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Package unsigned artifact
+        run: scripts/package-local.sh
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KAMINotes-local
+          path: dist/

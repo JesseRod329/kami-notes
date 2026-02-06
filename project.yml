@@ -1,0 +1,68 @@
+name: KAMINotes
+options:
+  bundleIdPrefix: com.jesserod329
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    MACOSX_DEPLOYMENT_TARGET: 14.0
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    CLANG_WARN_DOCUMENTATION_COMMENTS: YES
+packages:
+  KeyboardShortcuts:
+    url: https://github.com/sindresorhus/KeyboardShortcuts
+    from: 1.16.0
+targets:
+  KAMINotes:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: KAMINotes
+    resources:
+      - KAMINotes/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jesserod329.kaminotes
+        PRODUCT_NAME: KAMINotes
+        INFOPLIST_FILE: KAMINotes/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: NO
+    dependencies:
+      - package: KeyboardShortcuts
+  KAMINotesTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: KAMINotesTests
+    dependencies:
+      - target: KAMINotes
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  KAMINotesUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: KAMINotesUITests
+    dependencies:
+      - target: KAMINotes
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: KAMINotes
+schemes:
+  KAMINotes:
+    build:
+      targets:
+        KAMINotes: all
+        KAMINotesTests: [test]
+        KAMINotesUITests: [test]
+    test:
+      targets:
+        - KAMINotesTests
+        - KAMINotesUITests

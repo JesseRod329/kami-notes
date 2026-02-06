@@ -1,0 +1,720 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04D873DE8A6523F517251D20 /* NoteStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789A84EA0AF37E1D07C742D3 /* NoteStoreTests.swift */; };
+		05F8CAEE1AC738B40165411B /* NotePersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9807BAE1E86BCE7C2F58F037 /* NotePersistence.swift */; };
+		0A568CF31AFA2B89C09CB325 /* KAMINotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1B54389EAEFE065CE54D28 /* KAMINotesApp.swift */; };
+		232369D1E40FA98ADC46A1C0 /* NoteDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8537C352D3ABA7E40171A2 /* NoteDocument.swift */; };
+		29172B6F2BA70D947FB682D8 /* PanelAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E06694923B12867B279DADFD /* PanelAnimator.swift */; };
+		36711389F33A5C567D128D71 /* NotchGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7CBB8D08721D15C18D7EDD /* NotchGeometry.swift */; };
+		4404D5229D7BB9AA33FFC698 /* HotkeySetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D455350635F3D766B0C5B11 /* HotkeySetupView.swift */; };
+		4847C93E6B6A9C1DCD3E9450 /* NotchHitWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33744ED7400A657250B57022 /* NotchHitWindowController.swift */; };
+		4A2F871B6FA7E84D103236C7 /* HotkeyName.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBB9DEB62189E4EE934904BF /* HotkeyName.swift */; };
+		701DBA3236A5E9EC0CCEF579 /* StickyNoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC25739B4D113DC639EF401 /* StickyNoteEditorView.swift */; };
+		72E60375C3F047D0A90B0231 /* GlassCapabilityResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */; };
+		74404129B4ED37BBD1118AA1 /* GlassCapabilityResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */; };
+		760F2879C5C3FB9590938172 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2FAE32C4B7A583F15FED3749 /* Assets.xcassets */; };
+		7A8164983EC395F622BEFB29 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50D922B16379C1085C98C88 /* HotkeyManager.swift */; };
+		7AC43A817823A63D16FA7332 /* HotkeySetupWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBA1B2BB4C8BD4CB06EBC20 /* HotkeySetupWindowController.swift */; };
+		7F7700752352B83E10DC6750 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C844A39CA62E8304F172722 /* AppDelegate.swift */; };
+		814658A9F30497CD6DA34873 /* PanelWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B85177FD7E19CD5B5EFEBBF /* PanelWindowController.swift */; };
+		81E8FB892CD1B0A0A2111AB5 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = BD770D877B73E56B56AE7F52 /* KeyboardShortcuts */; };
+		8D88413546748CFA57ECE390 /* NotePersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CA3B31997AF7D861199D3B4 /* NotePersistenceTests.swift */; };
+		92BC4E0F17A0869814D9F430 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA0247707991AC9B95A9B9EF /* AppPreferences.swift */; };
+		98422BE495971FD3952F8168 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC6957829842E17661EC017 /* SettingsView.swift */; };
+		996E1752D7D9CB493EBDA652 /* GlassStyleRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27BC479CCBAC685CADFEE9B /* GlassStyleRenderer.swift */; };
+		B4BCBE0C0C0679D60D3FD35D /* ExpandCollapseFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B63EC96659528FE8783303 /* ExpandCollapseFlowTests.swift */; };
+		BEE297119CFD27DB41495975 /* PanelState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F58E17DCCCA9966FD6CA6BD0 /* PanelState.swift */; };
+		C0DA0DBF233E22D5EAA29B13 /* PanelStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A966AE3AFE8AA77094ACB86 /* PanelStateTests.swift */; };
+		C5269707980B647E4542B28D /* HotkeyManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */; };
+		D63E7DB840E493985E67E70A /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4689704EFABC3FEF527CA230 /* AboutView.swift */; };
+		E3BF2A5C08DE71B0DE513720 /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D88AF8E25DC66139AE84CF0A /* NoteStore.swift */; };
+		E7BE6ACB8F3974E361CB499A /* MarkdownToggleFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 621D896AD640A216C716DFE4 /* MarkdownToggleFlowTests.swift */; };
+		F4D10C488F5E20908AE3C072 /* MarkdownPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */; };
+		F538F82DA7743DDD7B2490F3 /* HighlighterPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19230371EBF726C551EFB819 /* HighlighterPalette.swift */; };
+		FC92C890AA7141542489B2B7 /* GlassMaterialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD94638A9ECE7ECE67343D0 /* GlassMaterialView.swift */; };
+		FD663F6D93675A2351D24430 /* NotePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F19F26CD0259D82A48B2D0 /* NotePanelView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5E05D6EC45C04A59A9AB92E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 69F9B1B24CE28DD11CA76F4F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 192D2261709FFA1A1A433E0D;
+			remoteInfo = KAMINotes;
+		};
+		69EA190E7A1980B0D638808A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 69F9B1B24CE28DD11CA76F4F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 192D2261709FFA1A1A433E0D;
+			remoteInfo = KAMINotes;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0BD94638A9ECE7ECE67343D0 /* GlassMaterialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassMaterialView.swift; sourceTree = "<group>"; };
+		0D8537C352D3ABA7E40171A2 /* NoteDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDocument.swift; sourceTree = "<group>"; };
+		19230371EBF726C551EFB819 /* HighlighterPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlighterPalette.swift; sourceTree = "<group>"; };
+		1B7CBB8D08721D15C18D7EDD /* NotchGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchGeometry.swift; sourceTree = "<group>"; };
+		1B85177FD7E19CD5B5EFEBBF /* PanelWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelWindowController.swift; sourceTree = "<group>"; };
+		1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownPreviewView.swift; sourceTree = "<group>"; };
+		2A966AE3AFE8AA77094ACB86 /* PanelStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelStateTests.swift; sourceTree = "<group>"; };
+		2EBA1B2BB4C8BD4CB06EBC20 /* HotkeySetupWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeySetupWindowController.swift; sourceTree = "<group>"; };
+		2FAE32C4B7A583F15FED3749 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		33744ED7400A657250B57022 /* NotchHitWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchHitWindowController.swift; sourceTree = "<group>"; };
+		33CF9A7055E7E8872ECEE30B /* KAMINotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KAMINotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DC25739B4D113DC639EF401 /* StickyNoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickyNoteEditorView.swift; sourceTree = "<group>"; };
+		3F1B54389EAEFE065CE54D28 /* KAMINotesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KAMINotesApp.swift; sourceTree = "<group>"; };
+		4689704EFABC3FEF527CA230 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		4C844A39CA62E8304F172722 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4CA3B31997AF7D861199D3B4 /* NotePersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePersistenceTests.swift; sourceTree = "<group>"; };
+		4D455350635F3D766B0C5B11 /* HotkeySetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeySetupView.swift; sourceTree = "<group>"; };
+		5AC6957829842E17661EC017 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		621D896AD640A216C716DFE4 /* MarkdownToggleFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownToggleFlowTests.swift; sourceTree = "<group>"; };
+		67F19F26CD0259D82A48B2D0 /* NotePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePanelView.swift; sourceTree = "<group>"; };
+		789A84EA0AF37E1D07C742D3 /* NoteStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStoreTests.swift; sourceTree = "<group>"; };
+		7B79D772CAAE86E7C9458127 /* KAMINotesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KAMINotesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManagerTests.swift; sourceTree = "<group>"; };
+		9807BAE1E86BCE7C2F58F037 /* NotePersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePersistence.swift; sourceTree = "<group>"; };
+		9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCapabilityResolver.swift; sourceTree = "<group>"; };
+		A0897FD4FBC577F55E166885 /* KAMINotesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KAMINotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7B63EC96659528FE8783303 /* ExpandCollapseFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpandCollapseFlowTests.swift; sourceTree = "<group>"; };
+		CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCapabilityResolverTests.swift; sourceTree = "<group>"; };
+		D88AF8E25DC66139AE84CF0A /* NoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStore.swift; sourceTree = "<group>"; };
+		E06694923B12867B279DADFD /* PanelAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelAnimator.swift; sourceTree = "<group>"; };
+		EA0247707991AC9B95A9B9EF /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		F27BC479CCBAC685CADFEE9B /* GlassStyleRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassStyleRenderer.swift; sourceTree = "<group>"; };
+		F50D922B16379C1085C98C88 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		F58E17DCCCA9966FD6CA6BD0 /* PanelState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelState.swift; sourceTree = "<group>"; };
+		F6467E608A0CA5719D88F825 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FBB9DEB62189E4EE934904BF /* HotkeyName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyName.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF23A6E8FF91DB72E9D0578E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81E8FB892CD1B0A0A2111AB5 /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D432D1DD87899A6603B6E50 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				4689704EFABC3FEF527CA230 /* AboutView.swift */,
+				0BD94638A9ECE7ECE67343D0 /* GlassMaterialView.swift */,
+				1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */,
+				1B7CBB8D08721D15C18D7EDD /* NotchGeometry.swift */,
+				33744ED7400A657250B57022 /* NotchHitWindowController.swift */,
+				67F19F26CD0259D82A48B2D0 /* NotePanelView.swift */,
+				E06694923B12867B279DADFD /* PanelAnimator.swift */,
+				1B85177FD7E19CD5B5EFEBBF /* PanelWindowController.swift */,
+				3DC25739B4D113DC639EF401 /* StickyNoteEditorView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		41A54F2AC8A919260552C827 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */,
+				F27BC479CCBAC685CADFEE9B /* GlassStyleRenderer.swift */,
+				19230371EBF726C551EFB819 /* HighlighterPalette.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		617A76E6EDE9C6B17C876682 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				EA0247707991AC9B95A9B9EF /* AppPreferences.swift */,
+			);
+			path = Preferences;
+			sourceTree = "<group>";
+		};
+		65B7DE5C445DBD77C8628686 /* KAMINotesUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C7B63EC96659528FE8783303 /* ExpandCollapseFlowTests.swift */,
+				621D896AD640A216C716DFE4 /* MarkdownToggleFlowTests.swift */,
+			);
+			path = KAMINotesUITests;
+			sourceTree = "<group>";
+		};
+		7E83F53F173D60D4C5C078AB /* State */ = {
+			isa = PBXGroup;
+			children = (
+				F58E17DCCCA9966FD6CA6BD0 /* PanelState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		7F5C83B507673DB08F9B4496 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33CF9A7055E7E8872ECEE30B /* KAMINotes.app */,
+				7B79D772CAAE86E7C9458127 /* KAMINotesTests.xctest */,
+				A0897FD4FBC577F55E166885 /* KAMINotesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83150B9FB8C2C9A428CD4CD1 /* KAMINotesTests */ = {
+			isa = PBXGroup;
+			children = (
+				CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */,
+				8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */,
+				4CA3B31997AF7D861199D3B4 /* NotePersistenceTests.swift */,
+				789A84EA0AF37E1D07C742D3 /* NoteStoreTests.swift */,
+				2A966AE3AFE8AA77094ACB86 /* PanelStateTests.swift */,
+			);
+			path = KAMINotesTests;
+			sourceTree = "<group>";
+		};
+		9B0DFA90F919DCE089A3E39D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4C844A39CA62E8304F172722 /* AppDelegate.swift */,
+				3F1B54389EAEFE065CE54D28 /* KAMINotesApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AF3D71588317C4B8AFA7B340 /* KAMINotes */ = {
+			isa = PBXGroup;
+			children = (
+				2FAE32C4B7A583F15FED3749 /* Assets.xcassets */,
+				F6467E608A0CA5719D88F825 /* Info.plist */,
+				9B0DFA90F919DCE089A3E39D /* App */,
+				ED3E66A778B01E01DE53FDBA /* Hotkey */,
+				C2B3F4763DFB37317659FBBE /* Notes */,
+				617A76E6EDE9C6B17C876682 /* Preferences */,
+				D75E8E34C5E6512CBA1ECAA5 /* Settings */,
+				7E83F53F173D60D4C5C078AB /* State */,
+				41A54F2AC8A919260552C827 /* Theme */,
+				3D432D1DD87899A6603B6E50 /* UI */,
+			);
+			path = KAMINotes;
+			sourceTree = "<group>";
+		};
+		C2B3F4763DFB37317659FBBE /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				0D8537C352D3ABA7E40171A2 /* NoteDocument.swift */,
+				9807BAE1E86BCE7C2F58F037 /* NotePersistence.swift */,
+				D88AF8E25DC66139AE84CF0A /* NoteStore.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		D6734A5B5F03105EFBF31ED1 = {
+			isa = PBXGroup;
+			children = (
+				AF3D71588317C4B8AFA7B340 /* KAMINotes */,
+				83150B9FB8C2C9A428CD4CD1 /* KAMINotesTests */,
+				65B7DE5C445DBD77C8628686 /* KAMINotesUITests */,
+				7F5C83B507673DB08F9B4496 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D75E8E34C5E6512CBA1ECAA5 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				5AC6957829842E17661EC017 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		ED3E66A778B01E01DE53FDBA /* Hotkey */ = {
+			isa = PBXGroup;
+			children = (
+				F50D922B16379C1085C98C88 /* HotkeyManager.swift */,
+				FBB9DEB62189E4EE934904BF /* HotkeyName.swift */,
+				4D455350635F3D766B0C5B11 /* HotkeySetupView.swift */,
+				2EBA1B2BB4C8BD4CB06EBC20 /* HotkeySetupWindowController.swift */,
+			);
+			path = Hotkey;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		192D2261709FFA1A1A433E0D /* KAMINotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D04B02DC4109589FFEA63F81 /* Build configuration list for PBXNativeTarget "KAMINotes" */;
+			buildPhases = (
+				E47592DED82B67C4F6CD00D0 /* Sources */,
+				1C55B4C00629D5C1379466F6 /* Resources */,
+				CF23A6E8FF91DB72E9D0578E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KAMINotes;
+			packageProductDependencies = (
+				BD770D877B73E56B56AE7F52 /* KeyboardShortcuts */,
+			);
+			productName = KAMINotes;
+			productReference = 33CF9A7055E7E8872ECEE30B /* KAMINotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9B18A5949FAEA7EBCFDDF2B9 /* KAMINotesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A3BBFE6FE969F86806DEFC54 /* Build configuration list for PBXNativeTarget "KAMINotesUITests" */;
+			buildPhases = (
+				6AD799B6FAEF519A1B75CABE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E585372498BFBAF307E6B649 /* PBXTargetDependency */,
+			);
+			name = KAMINotesUITests;
+			packageProductDependencies = (
+			);
+			productName = KAMINotesUITests;
+			productReference = A0897FD4FBC577F55E166885 /* KAMINotesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B0702A76E6F3A61FCCE840FD /* KAMINotesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DA50C5785DF24D3F043D498 /* Build configuration list for PBXNativeTarget "KAMINotesTests" */;
+			buildPhases = (
+				91B5B962D816DD0F07E95D50 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FBE35399A0E07667EE2EBBE5 /* PBXTargetDependency */,
+			);
+			name = KAMINotesTests;
+			packageProductDependencies = (
+			);
+			productName = KAMINotesTests;
+			productReference = 7B79D772CAAE86E7C9458127 /* KAMINotesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		69F9B1B24CE28DD11CA76F4F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9B18A5949FAEA7EBCFDDF2B9 = {
+						TestTargetID = 192D2261709FFA1A1A433E0D;
+					};
+				};
+			};
+			buildConfigurationList = A1875D33479418BFD520B190 /* Build configuration list for PBXProject "KAMINotes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D6734A5B5F03105EFBF31ED1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EEA444F903AB234F30839256 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				192D2261709FFA1A1A433E0D /* KAMINotes */,
+				B0702A76E6F3A61FCCE840FD /* KAMINotesTests */,
+				9B18A5949FAEA7EBCFDDF2B9 /* KAMINotesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1C55B4C00629D5C1379466F6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				760F2879C5C3FB9590938172 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6AD799B6FAEF519A1B75CABE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4BCBE0C0C0679D60D3FD35D /* ExpandCollapseFlowTests.swift in Sources */,
+				E7BE6ACB8F3974E361CB499A /* MarkdownToggleFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91B5B962D816DD0F07E95D50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74404129B4ED37BBD1118AA1 /* GlassCapabilityResolverTests.swift in Sources */,
+				C5269707980B647E4542B28D /* HotkeyManagerTests.swift in Sources */,
+				8D88413546748CFA57ECE390 /* NotePersistenceTests.swift in Sources */,
+				04D873DE8A6523F517251D20 /* NoteStoreTests.swift in Sources */,
+				C0DA0DBF233E22D5EAA29B13 /* PanelStateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E47592DED82B67C4F6CD00D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D63E7DB840E493985E67E70A /* AboutView.swift in Sources */,
+				7F7700752352B83E10DC6750 /* AppDelegate.swift in Sources */,
+				92BC4E0F17A0869814D9F430 /* AppPreferences.swift in Sources */,
+				72E60375C3F047D0A90B0231 /* GlassCapabilityResolver.swift in Sources */,
+				FC92C890AA7141542489B2B7 /* GlassMaterialView.swift in Sources */,
+				996E1752D7D9CB493EBDA652 /* GlassStyleRenderer.swift in Sources */,
+				F538F82DA7743DDD7B2490F3 /* HighlighterPalette.swift in Sources */,
+				7A8164983EC395F622BEFB29 /* HotkeyManager.swift in Sources */,
+				4A2F871B6FA7E84D103236C7 /* HotkeyName.swift in Sources */,
+				4404D5229D7BB9AA33FFC698 /* HotkeySetupView.swift in Sources */,
+				7AC43A817823A63D16FA7332 /* HotkeySetupWindowController.swift in Sources */,
+				0A568CF31AFA2B89C09CB325 /* KAMINotesApp.swift in Sources */,
+				F4D10C488F5E20908AE3C072 /* MarkdownPreviewView.swift in Sources */,
+				36711389F33A5C567D128D71 /* NotchGeometry.swift in Sources */,
+				4847C93E6B6A9C1DCD3E9450 /* NotchHitWindowController.swift in Sources */,
+				232369D1E40FA98ADC46A1C0 /* NoteDocument.swift in Sources */,
+				FD663F6D93675A2351D24430 /* NotePanelView.swift in Sources */,
+				05F8CAEE1AC738B40165411B /* NotePersistence.swift in Sources */,
+				E3BF2A5C08DE71B0DE513720 /* NoteStore.swift in Sources */,
+				29172B6F2BA70D947FB682D8 /* PanelAnimator.swift in Sources */,
+				BEE297119CFD27DB41495975 /* PanelState.swift in Sources */,
+				814658A9F30497CD6DA34873 /* PanelWindowController.swift in Sources */,
+				98422BE495971FD3952F8168 /* SettingsView.swift in Sources */,
+				701DBA3236A5E9EC0CCEF579 /* StickyNoteEditorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E585372498BFBAF307E6B649 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 192D2261709FFA1A1A433E0D /* KAMINotes */;
+			targetProxy = 69EA190E7A1980B0D638808A /* PBXContainerItemProxy */;
+		};
+		FBE35399A0E07667EE2EBBE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 192D2261709FFA1A1A433E0D /* KAMINotes */;
+			targetProxy = 5E05D6EC45C04A59A9AB92E9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		092948436D94A14FD60CA86F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.KAMINotesTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KAMINotes.app/Contents/MacOS/KAMINotes";
+			};
+			name = Release;
+		};
+		626F3194658AD98573B1DF6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.KAMINotesTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KAMINotes.app/Contents/MacOS/KAMINotes";
+			};
+			name = Debug;
+		};
+		747F8FE1BF3263C42046BE18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KAMINotes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.kaminotes;
+				PRODUCT_NAME = KAMINotes;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		962A3C3934E416EEED72F94E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KAMINotes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.kaminotes;
+				PRODUCT_NAME = KAMINotes;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9F27A301397B782E98BA2DAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A37174FF9D153973084815C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.KAMINotesUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = KAMINotes;
+			};
+			name = Debug;
+		};
+		DB89925F204BA49067126DA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		EC79029C508DE828570FD2C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jesserod329.KAMINotesUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = KAMINotes;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5DA50C5785DF24D3F043D498 /* Build configuration list for PBXNativeTarget "KAMINotesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				626F3194658AD98573B1DF6A /* Debug */,
+				092948436D94A14FD60CA86F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1875D33479418BFD520B190 /* Build configuration list for PBXProject "KAMINotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F27A301397B782E98BA2DAF /* Debug */,
+				DB89925F204BA49067126DA5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3BBFE6FE969F86806DEFC54 /* Build configuration list for PBXNativeTarget "KAMINotesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A37174FF9D153973084815C7 /* Debug */,
+				EC79029C508DE828570FD2C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D04B02DC4109589FFEA63F81 /* Build configuration list for PBXNativeTarget "KAMINotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				747F8FE1BF3263C42046BE18 /* Debug */,
+				962A3C3934E416EEED72F94E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EEA444F903AB234F30839256 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.16.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BD770D877B73E56B56AE7F52 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EEA444F903AB234F30839256 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 69F9B1B24CE28DD11CA76F4F /* Project object */;
+}
