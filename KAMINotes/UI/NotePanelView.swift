@@ -49,12 +49,38 @@ struct NotePanelView: View {
         )
     }
 
+    private var glassAmountBinding: Binding<Double> {
+        Binding(
+            get: { noteStore.glassAmount },
+            set: {
+                noteStore.setGlassAmount($0)
+                panelState.contentDidChange()
+            }
+        )
+    }
+
+    private var highlighterPresetBinding: Binding<HighlighterPreset> {
+        Binding(
+            get: { noteStore.highlighterPreset },
+            set: {
+                noteStore.setHighlighterPreset($0)
+                panelState.contentDidChange()
+            }
+        )
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             header
                 .padding(.horizontal, 14)
                 .padding(.top, 12)
                 .padding(.bottom, 10)
+
+            Divider().overlay(Color.primary.opacity(0.08))
+            editorControls
+                .padding(.horizontal, 14)
+                .padding(.top, 10)
+                .padding(.bottom, 8)
 
             Divider().overlay(Color.primary.opacity(0.08))
 
@@ -64,6 +90,7 @@ struct NotePanelView: View {
                         markdown: markdownBinding,
                         visualMode: noteStore.visualMode,
                         accent: noteStore.accent,
+                        highlighterPreset: noteStore.highlighterPreset,
                         onFocusChange: { focused in
                             panelState.setEditorFocused(focused)
                         }
@@ -143,6 +170,38 @@ struct NotePanelView: View {
         }
     }
 
+    private var editorControls: some View {
+        HStack(spacing: 12) {
+            Picker("Highlighter", selection: highlighterPresetBinding) {
+                ForEach(HighlighterPreset.allCases, id: \.self) { preset in
+                    Text(preset.displayName).tag(preset)
+                }
+            }
+            .labelsHidden()
+            .frame(width: 126)
+            .accessibilityLabel("Highlighter")
+            .accessibilityIdentifier("highlighter-preset-picker")
+
+            if noteStore.visualMode == .glass {
+                HStack(spacing: 8) {
+                    Text("Liquid")
+                        .font(.caption.weight(.medium))
+                        .foregroundStyle(.secondary)
+                    Slider(value: glassAmountBinding, in: 0...1, step: 0.01)
+                        .frame(maxWidth: .infinity)
+                        .accessibilityLabel("Liquid Amount")
+                        .accessibilityIdentifier("glass-amount-slider")
+                    Text("\(Int(noteStore.glassAmount * 100))%")
+                        .font(.caption.monospacedDigit())
+                        .foregroundStyle(.secondary)
+                        .frame(width: 40, alignment: .trailing)
+                }
+            } else {
+                Spacer(minLength: 0)
+            }
+        }
+    }
+
     @ViewBuilder
     private var panelBackground: some View {
         if noteStore.visualMode == .sticky {
@@ -150,7 +209,11 @@ struct NotePanelView: View {
                 .fill(noteStore.accent.stickyBackground)
                 .shadow(color: .black.opacity(0.16), radius: 10, x: 0, y: 8)
         } else {
-            GlassMaterialView(accent: noteStore.accent, cornerRadius: NotchGeometry.panelCornerRadius)
+            GlassMaterialView(
+                accent: noteStore.accent,
+                glassAmount: noteStore.glassAmount,
+                cornerRadius: NotchGeometry.panelCornerRadius
+            )
         }
     }
 }

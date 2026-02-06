@@ -21,6 +21,8 @@ KAMI NOTES is a notch-anchored macOS sticky note app for one quick temporary tho
 - Springboard expansion from notch hit region.
 - One persistent note saved at `~/Library/Application Support/KAMINotes/note.json`.
 - Markdown edit/preview toggle.
+- Highlighter typing preset in editor mode.
+- Continuous `Liquid Amount` slider in glass mode.
 - Smart hybrid auto-close policy.
 
 ## Platform Support
@@ -28,6 +30,15 @@ KAMI NOTES is a notch-anchored macOS sticky note app for one quick temporary tho
 - Baseline support: macOS 14+
 - Enhanced visuals: macOS 26 Tahoe+
 - Details: [docs/platform-support.md](docs/platform-support.md)
+
+## Shipped Behavior Matrix
+
+| Capability | macOS 26+ (Tahoe) | macOS 14-25 |
+|---|---|---|
+| Liquid Glass surface | Native `glassEffect` + `NSGlassEffectView` | Fallback material + tint overlay |
+| Liquid Amount slider | Full visual mapping to Tahoe glass recipe | Full control semantics with fallback recipe |
+| Highlighter typing preset | Editor typing preset with modern highlight attributes where available | Editor typing preset via fallback typing attributes |
+| Markdown preview tinting | Not tinted (editor-only highlighting) | Not tinted (editor-only highlighting) |
 
 ## Run Locally (Xcode)
 

@@ -52,6 +52,11 @@ final class NotePersistence: NotePersisting {
     }
 
     static func defaultFileURL() -> URL {
+        let environment = ProcessInfo.processInfo.environment
+        if let overridePath = environment["KAMINOTES_NOTE_PATH"], !overridePath.isEmpty {
+            return URL(fileURLWithPath: overridePath, isDirectory: false)
+        }
+
         let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
             ?? URL(fileURLWithPath: NSHomeDirectory()).appendingPathComponent("Library/Application Support", isDirectory: true)
         return appSupport

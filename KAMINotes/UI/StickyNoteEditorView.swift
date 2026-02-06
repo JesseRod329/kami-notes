@@ -4,27 +4,18 @@ struct StickyNoteEditorView: View {
     @Binding var markdown: String
     let visualMode: NoteVisualMode
     let accent: NoteAccent
+    let highlighterPreset: HighlighterPreset
     let onFocusChange: (Bool) -> Void
 
-    @FocusState private var isFocused: Bool
-
     var body: some View {
-        TextEditor(text: $markdown)
-            .font(.system(.body, design: .rounded))
+        HighlighterTextView(
+            text: $markdown,
+            highlighterPreset: highlighterPreset,
+            onFocusChange: onFocusChange
+        )
             .padding(10)
-            .scrollContentBackground(.hidden)
             .background(editorBackground)
             .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-            .focused($isFocused)
-            .onChange(of: isFocused) { _, focused in
-                onFocusChange(focused)
-            }
-            .onAppear {
-                onFocusChange(true)
-                DispatchQueue.main.async {
-                    isFocused = true
-                }
-            }
             .accessibilityIdentifier("markdown-editor")
     }
 

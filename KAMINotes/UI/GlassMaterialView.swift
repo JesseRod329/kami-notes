@@ -3,36 +3,41 @@ import SwiftUI
 
 struct GlassMaterialView: View {
     let accent: NoteAccent
+    let glassAmount: Double
     let cornerRadius: CGFloat
     let capabilityResolver: GlassCapabilityResolver
 
     init(
         accent: NoteAccent,
+        glassAmount: Double,
         cornerRadius: CGFloat = NotchGeometry.panelCornerRadius,
         capabilityResolver: GlassCapabilityResolver = GlassCapabilityResolver()
     ) {
         self.accent = accent
+        self.glassAmount = glassAmount
         self.cornerRadius = cornerRadius
         self.capabilityResolver = capabilityResolver
     }
 
     var body: some View {
         let capability = capabilityResolver.capability()
-        let renderer = GlassStyleRenderer(capability: capability, accent: accent)
+        let recipe = GlassIntensityMapper.recipe(for: capability, amount: glassAmount)
+        let renderer = GlassStyleRenderer(accent: accent, recipe: recipe)
 
         ZStack {
             switch capability {
             case .tahoeNative:
                 if #available(macOS 26.0, *) {
+                    let glass: Glass = recipe.tahoeStyle == .clear ? .clear : .regular
                     RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
                         .fill(.clear)
                         .glassEffect(
-                            .regular.tint(accent.glassTint.opacity(0.55)).interactive(),
+                            glass.tint(renderer.tahoeTint).interactive(),
                             in: RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
                         )
                         .backgroundExtensionEffect()
 
-                    TahoeGlassBackground(accent: accent, cornerRadius: cornerRadius)
+                    TahoeGlassBackground(accent: accent, cornerRadius: cornerRadius, recipe: recipe)
                         .allowsHitTesting(false)
                 } else {
                     legacyFallback(renderer: renderer)
@@ -63,15 +68,16 @@ struct GlassMaterialView: View {
 private struct TahoeGlassBackground: NSViewRepresentable {
     let accent: NoteAccent
     let cornerRadius: CGFloat
+    let recipe: GlassIntensityRecipe
 
     func makeNSView(context: Context) -> TahoeGlassContainer {
         let view = TahoeGlassContainer(frame: .zero)
-        view.apply(accent: accent, cornerRadius: cornerRadius)
+        view.apply(accent: accent, cornerRadius: cornerRadius, recipe: recipe)
         return view
     }
 
     func updateNSView(_ nsView: TahoeGlassContainer, context: Context) {
-        nsView.apply(accent: accent, cornerRadius: cornerRadius)
+        nsView.apply(accent: accent, cornerRadius: cornerRadius, recipe: recipe)
     }
 }
 
@@ -97,9 +103,9 @@ private final class TahoeGlassContainer: NSGlassEffectContainerView {
         glassView.frame = bounds
     }
 
-    func apply(accent: NoteAccent, cornerRadius: CGFloat) {
-        glassView.style = .regular
+    func apply(accent: NoteAccent, cornerRadius: CGFloat, recipe: GlassIntensityRecipe) {
+        glassView.style = recipe.tahoeStyle == .clear ? .clear : .regular
         glassView.cornerRadius = cornerRadius
-        glassView.tintColor = accent.nsGlassTint
+        glassView.tintColor = accent.nsGlassTint.withAlphaComponent(recipe.appKitTintAlpha)
     }
 }

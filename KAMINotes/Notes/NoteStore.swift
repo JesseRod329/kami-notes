@@ -8,6 +8,8 @@ final class NoteStore: ObservableObject {
     @Published var visualMode: NoteVisualMode
     @Published var accent: NoteAccent
     @Published var editorMode: EditorMode
+    @Published var glassAmount: Double
+    @Published var highlighterPreset: HighlighterPreset
     @Published private(set) var updatedAt: Date
 
     private let persistence: NotePersisting
@@ -21,6 +23,8 @@ final class NoteStore: ObservableObject {
         visualMode = bootstrap.visualMode
         accent = bootstrap.accent
         editorMode = bootstrap.editorMode
+        glassAmount = bootstrap.glassAmount
+        highlighterPreset = bootstrap.highlighterPreset
         updatedAt = bootstrap.updatedAt
 
         bindAutosave()
@@ -50,6 +54,16 @@ final class NoteStore: ObservableObject {
         updatedAt = Date()
     }
 
+    func setGlassAmount(_ value: Double) {
+        glassAmount = min(max(value, 0), 1)
+        updatedAt = Date()
+    }
+
+    func setHighlighterPreset(_ value: HighlighterPreset) {
+        highlighterPreset = value
+        updatedAt = Date()
+    }
+
     func reload() {
         let loaded = NoteStore.bootstrap(using: persistence)
         documentID = loaded.id
@@ -57,19 +71,25 @@ final class NoteStore: ObservableObject {
         visualMode = loaded.visualMode
         accent = loaded.accent
         editorMode = loaded.editorMode
+        glassAmount = loaded.glassAmount
+        highlighterPreset = loaded.highlighterPreset
         updatedAt = loaded.updatedAt
     }
 
     private func bindAutosave() {
-        Publishers.CombineLatest4(
-            $markdown.removeDuplicates(),
-            $visualMode.removeDuplicates(),
-            $accent.removeDuplicates(),
-            $editorMode.removeDuplicates()
-        )
+        let stateChanges = Publishers.MergeMany([
+            $markdown.removeDuplicates().map { _ in () }.eraseToAnyPublisher(),
+            $visualMode.removeDuplicates().map { _ in () }.eraseToAnyPublisher(),
+            $accent.removeDuplicates().map { _ in () }.eraseToAnyPublisher(),
+            $editorMode.removeDuplicates().map { _ in () }.eraseToAnyPublisher(),
+            $glassAmount.removeDuplicates().map { _ in () }.eraseToAnyPublisher(),
+            $highlighterPreset.removeDuplicates().map { _ in () }.eraseToAnyPublisher()
+        ])
+
+        stateChanges
         .dropFirst()
         .debounce(for: .milliseconds(250), scheduler: DispatchQueue.main)
-        .sink { [weak self] _, _, _, _ in
+        .sink { [weak self] _ in
             self?.persistCurrentState()
         }
         .store(in: &cancellables)
@@ -82,6 +102,8 @@ final class NoteStore: ObservableObject {
             visualMode: visualMode,
             accent: accent,
             editorMode: editorMode,
+            glassAmount: glassAmount,
+            highlighterPreset: highlighterPreset,
             updatedAt: Date()
         )
         updatedAt = doc.updatedAt

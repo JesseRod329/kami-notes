@@ -19,6 +19,7 @@
 		701DBA3236A5E9EC0CCEF579 /* StickyNoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC25739B4D113DC639EF401 /* StickyNoteEditorView.swift */; };
 		72E60375C3F047D0A90B0231 /* GlassCapabilityResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */; };
 		74404129B4ED37BBD1118AA1 /* GlassCapabilityResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */; };
+		7558841CDB4B26C9755024D7 /* GlassControlsFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EC45595F642E6A0F9C1F550 /* GlassControlsFlowTests.swift */; };
 		760F2879C5C3FB9590938172 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2FAE32C4B7A583F15FED3749 /* Assets.xcassets */; };
 		7A8164983EC395F622BEFB29 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50D922B16379C1085C98C88 /* HotkeyManager.swift */; };
 		7AC43A817823A63D16FA7332 /* HotkeySetupWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBA1B2BB4C8BD4CB06EBC20 /* HotkeySetupWindowController.swift */; };
@@ -34,12 +35,15 @@
 		C0DA0DBF233E22D5EAA29B13 /* PanelStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A966AE3AFE8AA77094ACB86 /* PanelStateTests.swift */; };
 		C5269707980B647E4542B28D /* HotkeyManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */; };
 		D63E7DB840E493985E67E70A /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4689704EFABC3FEF527CA230 /* AboutView.swift */; };
+		E35FB508A79B7DA8763D9D52 /* HighlighterTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC28A1C7B4A70DEBC30B7EFD /* HighlighterTextView.swift */; };
 		E3BF2A5C08DE71B0DE513720 /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D88AF8E25DC66139AE84CF0A /* NoteStore.swift */; };
 		E7BE6ACB8F3974E361CB499A /* MarkdownToggleFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 621D896AD640A216C716DFE4 /* MarkdownToggleFlowTests.swift */; };
+		E9AB184CFFA2D9698FB12E5F /* GlassIntensityMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8375D5F8DF548E85C7A2773C /* GlassIntensityMapperTests.swift */; };
 		F4D10C488F5E20908AE3C072 /* MarkdownPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */; };
 		F538F82DA7743DDD7B2490F3 /* HighlighterPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19230371EBF726C551EFB819 /* HighlighterPalette.swift */; };
 		FC92C890AA7141542489B2B7 /* GlassMaterialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD94638A9ECE7ECE67343D0 /* GlassMaterialView.swift */; };
 		FD663F6D93675A2351D24430 /* NotePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F19F26CD0259D82A48B2D0 /* NotePanelView.swift */; };
+		FDE1598E706A364262A75ACD /* GlassIntensityMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F4432A03BACA6D98064C01A /* GlassIntensityMapper.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,6 +70,7 @@
 		1B7CBB8D08721D15C18D7EDD /* NotchGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchGeometry.swift; sourceTree = "<group>"; };
 		1B85177FD7E19CD5B5EFEBBF /* PanelWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelWindowController.swift; sourceTree = "<group>"; };
 		1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownPreviewView.swift; sourceTree = "<group>"; };
+		1F4432A03BACA6D98064C01A /* GlassIntensityMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassIntensityMapper.swift; sourceTree = "<group>"; };
 		2A966AE3AFE8AA77094ACB86 /* PanelStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelStateTests.swift; sourceTree = "<group>"; };
 		2EBA1B2BB4C8BD4CB06EBC20 /* HotkeySetupWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeySetupWindowController.swift; sourceTree = "<group>"; };
 		2FAE32C4B7A583F15FED3749 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -82,13 +87,16 @@
 		67F19F26CD0259D82A48B2D0 /* NotePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePanelView.swift; sourceTree = "<group>"; };
 		789A84EA0AF37E1D07C742D3 /* NoteStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStoreTests.swift; sourceTree = "<group>"; };
 		7B79D772CAAE86E7C9458127 /* KAMINotesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KAMINotesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8375D5F8DF548E85C7A2773C /* GlassIntensityMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassIntensityMapperTests.swift; sourceTree = "<group>"; };
 		8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManagerTests.swift; sourceTree = "<group>"; };
 		9807BAE1E86BCE7C2F58F037 /* NotePersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePersistence.swift; sourceTree = "<group>"; };
 		9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCapabilityResolver.swift; sourceTree = "<group>"; };
+		9EC45595F642E6A0F9C1F550 /* GlassControlsFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassControlsFlowTests.swift; sourceTree = "<group>"; };
 		A0897FD4FBC577F55E166885 /* KAMINotesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KAMINotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C7B63EC96659528FE8783303 /* ExpandCollapseFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpandCollapseFlowTests.swift; sourceTree = "<group>"; };
 		CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCapabilityResolverTests.swift; sourceTree = "<group>"; };
 		D88AF8E25DC66139AE84CF0A /* NoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStore.swift; sourceTree = "<group>"; };
+		DC28A1C7B4A70DEBC30B7EFD /* HighlighterTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlighterTextView.swift; sourceTree = "<group>"; };
 		E06694923B12867B279DADFD /* PanelAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelAnimator.swift; sourceTree = "<group>"; };
 		EA0247707991AC9B95A9B9EF /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
 		F27BC479CCBAC685CADFEE9B /* GlassStyleRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassStyleRenderer.swift; sourceTree = "<group>"; };
@@ -115,6 +123,7 @@
 			children = (
 				4689704EFABC3FEF527CA230 /* AboutView.swift */,
 				0BD94638A9ECE7ECE67343D0 /* GlassMaterialView.swift */,
+				DC28A1C7B4A70DEBC30B7EFD /* HighlighterTextView.swift */,
 				1F328556CC6E11F7C945EDC6 /* MarkdownPreviewView.swift */,
 				1B7CBB8D08721D15C18D7EDD /* NotchGeometry.swift */,
 				33744ED7400A657250B57022 /* NotchHitWindowController.swift */,
@@ -130,6 +139,7 @@
 			isa = PBXGroup;
 			children = (
 				9D854930FDF472075BF31815 /* GlassCapabilityResolver.swift */,
+				1F4432A03BACA6D98064C01A /* GlassIntensityMapper.swift */,
 				F27BC479CCBAC685CADFEE9B /* GlassStyleRenderer.swift */,
 				19230371EBF726C551EFB819 /* HighlighterPalette.swift */,
 			);
@@ -148,6 +158,7 @@
 			isa = PBXGroup;
 			children = (
 				C7B63EC96659528FE8783303 /* ExpandCollapseFlowTests.swift */,
+				9EC45595F642E6A0F9C1F550 /* GlassControlsFlowTests.swift */,
 				621D896AD640A216C716DFE4 /* MarkdownToggleFlowTests.swift */,
 			);
 			path = KAMINotesUITests;
@@ -175,6 +186,7 @@
 			isa = PBXGroup;
 			children = (
 				CEF2596F6EC399E8D625DF14 /* GlassCapabilityResolverTests.swift */,
+				8375D5F8DF548E85C7A2773C /* GlassIntensityMapperTests.swift */,
 				8AD3C2B8E9693B5A490811C7 /* HotkeyManagerTests.swift */,
 				4CA3B31997AF7D861199D3B4 /* NotePersistenceTests.swift */,
 				789A84EA0AF37E1D07C742D3 /* NoteStoreTests.swift */,
@@ -362,6 +374,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B4BCBE0C0C0679D60D3FD35D /* ExpandCollapseFlowTests.swift in Sources */,
+				7558841CDB4B26C9755024D7 /* GlassControlsFlowTests.swift in Sources */,
 				E7BE6ACB8F3974E361CB499A /* MarkdownToggleFlowTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -371,6 +384,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				74404129B4ED37BBD1118AA1 /* GlassCapabilityResolverTests.swift in Sources */,
+				E9AB184CFFA2D9698FB12E5F /* GlassIntensityMapperTests.swift in Sources */,
 				C5269707980B647E4542B28D /* HotkeyManagerTests.swift in Sources */,
 				8D88413546748CFA57ECE390 /* NotePersistenceTests.swift in Sources */,
 				04D873DE8A6523F517251D20 /* NoteStoreTests.swift in Sources */,
@@ -386,9 +400,11 @@
 				7F7700752352B83E10DC6750 /* AppDelegate.swift in Sources */,
 				92BC4E0F17A0869814D9F430 /* AppPreferences.swift in Sources */,
 				72E60375C3F047D0A90B0231 /* GlassCapabilityResolver.swift in Sources */,
+				FDE1598E706A364262A75ACD /* GlassIntensityMapper.swift in Sources */,
 				FC92C890AA7141542489B2B7 /* GlassMaterialView.swift in Sources */,
 				996E1752D7D9CB493EBDA652 /* GlassStyleRenderer.swift in Sources */,
 				F538F82DA7743DDD7B2490F3 /* HighlighterPalette.swift in Sources */,
+				E35FB508A79B7DA8763D9D52 /* HighlighterTextView.swift in Sources */,
 				7A8164983EC395F622BEFB29 /* HotkeyManager.swift in Sources */,
 				4A2F871B6FA7E84D103236C7 /* HotkeyName.swift in Sources */,
 				4404D5229D7BB9AA33FFC698 /* HotkeySetupView.swift in Sources */,

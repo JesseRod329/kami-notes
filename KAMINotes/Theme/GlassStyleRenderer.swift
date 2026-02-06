@@ -1,23 +1,22 @@
 import SwiftUI
 
 struct GlassStyleRenderer {
-    let capability: GlassCapability
     let accent: NoteAccent
+    let recipe: GlassIntensityRecipe
 
     var baseTint: Color {
-        switch capability {
-        case .tahoeNative:
-            accent.glassTint.opacity(0.14)
-        case .legacyFallback:
-            accent.glassTint.opacity(0.20)
-        }
+        accent.glassTint.opacity(recipe.fallbackTintOpacity)
     }
 
     var borderTint: Color {
-        accent.glassTint.opacity(capability == .tahoeNative ? 0.45 : 0.35)
+        accent.glassTint.opacity(recipe.borderOpacity)
     }
 
     var shadowOpacity: Double {
-        capability == .tahoeNative ? 0.16 : 0.24
+        recipe.shadowOpacity
+    }
+
+    var tahoeTint: Color {
+        accent.glassTint.opacity(recipe.tahoeTintOpacity)
     }
 }

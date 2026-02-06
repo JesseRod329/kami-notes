@@ -21,6 +21,24 @@ final class NoteStoreTests: XCTestCase {
 
         XCTAssertEqual(persistence.savedDocuments.last?.markdown, "quick thought")
     }
+
+    func test_autosave_runs_after_glass_amount_and_highlighter_change() async {
+        let persistence = MockPersistence(initialDocument: NoteDocument())
+        let store = NoteStore(persistence: persistence)
+
+        store.setGlassAmount(0.88)
+        store.setHighlighterPreset(.purple)
+
+        try? await Task.sleep(nanoseconds: 600_000_000)
+
+        guard let saved = persistence.savedDocuments.last else {
+            XCTFail("Expected autosave to produce at least one document")
+            return
+        }
+
+        XCTAssertEqual(saved.glassAmount, 0.88, accuracy: 0.0001)
+        XCTAssertEqual(saved.highlighterPreset, .purple)
+    }
 }
 
 private final class MockPersistence: NotePersisting {
